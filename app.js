@@ -5,7 +5,7 @@
   var CONTACTS = {
     email: '',     // (почта — см. EMAILS ниже)
     telegram: 'https://t.me/sqwytbb',
-    resume: ''     // например 'assets/resume.pdf'
+    resume: 'resume.pdf'     // например 'assets/resume.pdf'
   };
 
   var PAGES = ['home', 'sportmaster', 'tutors', 'coffee'];
